@@ -79,7 +79,7 @@ investment-portfolio-tracker/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/investment-portfolio-tracker.git
+git clone https://github.com/ajinkya029/investment-portfolio-tracker.git
 cd investment-portfolio-tracker
 ```
 
